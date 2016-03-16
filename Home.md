@@ -2,4 +2,12 @@ Welcome to the jk64-plugin-simplemap wiki!
 
 ## Plugin Reference
 
-## Useful Links
+* [[Plugin Attributes|plugin-attributes-reference]]
+* [[Plugin Events|plugin-events-reference]]
+* [[Version History|plugin-version-history]]
+
+## Useful links:
+
+* [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
+* [Get your Google API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key)
+* [apex.world](https://apex.world)
