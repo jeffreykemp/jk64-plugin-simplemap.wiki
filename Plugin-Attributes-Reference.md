@@ -41,3 +41,11 @@
 * **Restrict to Country code**
 
    Leave blank to allow geocoding to find any place on earth. Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country.
+
+* **Map Style**
+
+   The default map is styled as per the normal Google maps. Easiest way is to copy one from a site like https://snazzymaps.com/ - just click the "Copy" button on the style you like, and Paste into the plugin attribute. Refer to the Attribute help for a sample.
+
+* **Address Item** 
+
+   Google API Key required. When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here.
