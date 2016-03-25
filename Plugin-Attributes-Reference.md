@@ -52,7 +52,7 @@
 
 * **Geolocate** *(v0.4)*
 
-   If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location.
+   If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: `click_mymap(this.data.lat,this.data.lng)` (assuming your region static id is `mymap`).
 
 * **Geolocate Zoom** *(v0.4)*
 
