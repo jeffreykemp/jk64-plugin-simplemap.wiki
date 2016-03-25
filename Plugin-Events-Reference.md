@@ -16,7 +16,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   * `this.data.map` = the Google Map object
 
-* **geolocate**
+* **geolocate** *(v0.4)*
 
   This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
 
