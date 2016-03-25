@@ -4,7 +4,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapClick**
 
-  This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
+  This fires when the user clicks in the free area of the map. The event provides the following attributes accessible via Javascript:
 
   * `this.data.map` = the Google Map object
   * `this.data.lat` = the Latitude of the point where the user clicked
@@ -12,6 +12,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapLoaded**
 
-  This fires after the map has been initialised. The event has just the one attribute accessible via Javascript:
+  This fires after the map has been initialised. The event provides just the one attribute accessible via Javascript:
 
   * `this.data.map` = the Google Map object
+
+* **geolocate**
+
+  This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.lat` = the approximate Latitude of the user's current location
+  * `this.data.lng` = the approximate Longitude of the user's current location
