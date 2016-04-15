@@ -44,7 +44,7 @@
 
 * **Map Style**
 
-   The default map is styled as per the normal Google maps. Easiest way is to copy one from a site like https://snazzymaps.com/ - just click the "Copy" button on the style you like, and Paste into the plugin attribute. Refer to the Attribute help for a sample.
+   The default map is styled as per the normal Google maps. You can generate map styles using [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html). Another way is to copy one from a site like https://snazzymaps.com/ - just click the "Copy" button on the style you like, and Paste into the plugin attribute. Refer to the Attribute help for a sample.
 
 * **Address Item** 
 
