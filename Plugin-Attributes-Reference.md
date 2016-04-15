@@ -50,10 +50,14 @@
 
    Google API Key required. When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here.
 
-* **Geolocate** *(v0.4)*
+* **Geolocate**
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: `click_mymap(this.data.lat,this.data.lng)` (assuming your region static id is `mymap`).
 
-* **Geolocate Zoom** *(v0.4)*
+* **Zoom on Geolocate**
 
    If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
+
+* **Read-only**
+
+   By default, this plugin allows the user to click the map to move the marker. To make the map "readonly" (i.e. disallow the user from moving the marker), set this to a PL/SQL expression that evaluates to TRUE.
