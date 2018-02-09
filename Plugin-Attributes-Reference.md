@@ -61,3 +61,25 @@
 * **Read-only**
 
    By default, this plugin allows the user to click the map to move the marker. To make the map "readonly" (i.e. disallow the user from moving the marker), set this to a PL/SQL expression that evaluates to TRUE.
+
+* **Zoom enabled**
+
+   By default, the plugin allows the user to zoom the map interactively. To fix the map to the initial zoom level, set this attribute to a PL/SQL expression that evaluates to FALSE.
+
+* **Pan enabled**
+
+   By default, the plugin allows the user to pan (move) the map view to different points interactively. To fix the map to the starting location, set this attribute to a PL/SQL expression that evaluates to FALSE.
+
+* **Gesture Handling**
+
+   This attribute allows you to select how the map responds to touch gestures on a mobile device. Mobile web users often get frustrated when trying to scroll the page, but an embedded map captures their swipe and pans the map instead. This can even lead to users getting stuck on the map and having to reload the page in order to get back to the rest of the page.
+This option allows you to make scrolling more intuitive and less frustrating map interaction experience on mobile browsers. This may be set to one of the following values:
+
+  * "cooperative": Two-finger touch gestures pan and zoom the map, as do all mouse gestures. One-finger touch gestures are ignored by the map. In this mode, the map cooperates with the page, so that one-finger touch gestures can pan the page.
+  * "greedy": All touch gestures pan or zoom the map.
+  * "none": The map cannot be panned or zoomed by user gestures.
+  * "auto" (default): Gesture handling is automatically set to either cooperative or greedy, depending on whether the page is scrollable or not (defined by a comparison of the page body dimensions and the window dimensions).
+  
+  If the page is scrollable, "auto" sets the gesture handling mode to cooperative.
+  If the page is not scrollable, "auto" sets the gesture handling to greedy.
+  If the map is in an iFrame, "auto" sets the gesture handling to cooperative because the API can't determine whether the page is scrollable.
