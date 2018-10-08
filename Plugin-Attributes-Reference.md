@@ -2,7 +2,7 @@
 
 * **Google API Key**
 
-   Optional. If you don't set this, you may get a "Google Maps API warning: NoApiKeys" warning in the console log. You can add this later if required. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
+   Required. If you don't set this, you will get an error popup and a "NoApiKeys" error in the console log. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
 
 ## Component-level Attributes
 
@@ -32,11 +32,11 @@
 
 * **Enable Google Sign-In**
 
-   Set to Yes to enable Google sign-in on the map. Only works if you set the Google API Key.
+   [this parameter is no longer applicable]
 
 * **Geocode Item**
 
-   Set to a text item on the page. If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown. NOTE: requires a Google API key to be set at the application level.
+   Set to a text item on the page. If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
 * **Restrict to Country code**
 
@@ -48,7 +48,7 @@
 
 * **Address Item** 
 
-   Google API Key required. When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here.
+   When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here.
 
 * **Geolocate**
 
