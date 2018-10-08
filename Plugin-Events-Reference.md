@@ -38,8 +38,6 @@ var components = this.data.result.address_components;
 
 for (i=0; i<components.length; i++) {
 
-  apex.debug(components[i].types[0]+"="+components[i].short_name+" ("+components[i].long_name+")");
-
   switch (components[i].types[0]) {
   case "street_number" :
     $s("P1_STREET_NUMBER", components[i].short_name);
