@@ -26,7 +26,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **address**
 
-  This fires if the Address Item has been set and the user clicks on the map. Requires the Google API key to have been provided. The Google maps geocode API will be called to determine the closest address for the chosen location. If a non-empty result is returned, the formatted address will be copied into the Address Item, and then the **address** event will be triggered. The event will pass the following attribute, accessible via Javascript:
+  This fires if the Address Item has been set and the user clicks on the map. The Google maps geocode API will be called to determine the closest address for the chosen location. If a non-empty result is returned, the formatted address will be copied into the Address Item, and then the **address** event will be triggered. The event will pass the following attribute, accessible via Javascript:
 
   * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
     * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`.
