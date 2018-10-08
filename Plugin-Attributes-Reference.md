@@ -32,7 +32,7 @@
 
 * **Enable Google Sign-In**
 
-   [this parameter is no longer applicable]
+   Set to Yes to enable Google sign-in on the map.
 
 * **Geocode Item**
 
