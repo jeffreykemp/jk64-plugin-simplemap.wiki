@@ -30,10 +30,6 @@
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
-* **Enable Google Sign-In**
-
-   Set to Yes to enable Google sign-in on the map.
-
 * **Geocode Item**
 
    Set to a text item on the page. If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
@@ -83,3 +79,9 @@ This option allows you to make scrolling more intuitive and less frustrating map
   If the page is scrollable, "auto" sets the gesture handling mode to cooperative.
   If the page is not scrollable, "auto" sets the gesture handling to greedy.
   If the map is in an iFrame, "auto" sets the gesture handling to cooperative because the API can't determine whether the page is scrollable.
+
+## Deprecated / Removed Attributes
+
+These attributes are deprecated and will be removed in a future version (if not already).
+
+* **Enable Google Sign-In** - used to enable Google sign-in on the map. This feature was deprecated by Google Maps some time ago and is now simply ignored.
